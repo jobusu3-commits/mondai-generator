@@ -87,7 +87,7 @@ if st.button("類似問題を生成する", type="primary", use_container_width=
         full_text = ""
 
         with client.messages.stream(
-            model="claude-haiku-4-5-20251001",
+            model="claude-sonnet-4-6",
             max_tokens=4000,
             messages=messages
         ) as stream:
@@ -100,3 +100,5 @@ if st.button("類似問題を生成する", type="primary", use_container_width=
         st.divider()
         st.caption("コピー用（右上のアイコンでコピー）")
         st.code(full_text, language=None)
+
+        st.warning("⚠️ AIが生成した問題です。数値・順位・統計データは必ず原典や公式資料で確認してください。")
