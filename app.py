@@ -40,10 +40,10 @@ else:
 source_text = st.text_input("出典（任意）", placeholder="例：日経TEST 2023年度版 問題23")
 
 st.subheader("③ 生成する問題数")
-num_questions = st.radio("", [1, 3, 5, 10], horizontal=True)
+num_questions = st.radio("", [1, 3, 5, 10])
 
 st.subheader("④ 難易度")
-difficulty = st.radio("", ["同じ難易度", "少し難しく"], horizontal=True)
+difficulty = st.radio("", ["同じ難易度", "少し難しく"])
 
 if st.button("類似問題を生成する", type="primary", use_container_width=True):
     if not problem_text and not image_data:
